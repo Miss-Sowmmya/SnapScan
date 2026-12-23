@@ -1,0 +1,12 @@
+build/
+DerivedData/
+*.xcuserdata
+*.moved-aside
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xccheckout
+*.xcscmblueprint
+.build/
+.swiftpm/
+.DS_Store

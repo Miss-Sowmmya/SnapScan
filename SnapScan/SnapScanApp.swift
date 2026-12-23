@@ -1,11 +1,5 @@
-//
-//  SnapScanApp.swift
-//  SnapScan
-//
-//  Created by student on 23/12/26.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct SnapScanApp: App {
@@ -13,5 +7,6 @@ struct SnapScanApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Receipt.self)
     }
 }
